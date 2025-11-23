@@ -1,0 +1,34 @@
+[
+  {
+    "index": 0,
+    "timestamp": 1763891012353,
+    "data": {
+      "type": "genesis",
+      "message": "Initial block in the voting blockchain"
+    },
+    "previousHash": "0",
+    "hash": "065341c6de9090269a3d40b24ddf11ab36b43635f46c8d6b56ce23bbdaba1986"
+  },
+  {
+    "index": 1,
+    "timestamp": 1763891172709,
+    "data": {
+      "voterId": "abd@abmail.com",
+      "candidateId": 1,
+      "timestamp": 1763891172709
+    },
+    "previousHash": "065341c6de9090269a3d40b24ddf11ab36b43635f46c8d6b56ce23bbdaba1986",
+    "hash": "b79927f7505a8df5fd3e9bdd5c0769ab92a581d54201d4f608e44a157d90aad4"
+  },
+  {
+    "index": 2,
+    "timestamp": 1763891754121,
+    "data": {
+      "voterId": "1234",
+      "candidateId": 2,
+      "timestamp": 1763891754121
+    },
+    "previousHash": "b79927f7505a8df5fd3e9bdd5c0769ab92a581d54201d4f608e44a157d90aad4",
+    "hash": "b8bd661503a7b959373d37b68ff8f6c6a124b0a13a42b6eb6d620f4ef83acb17"
+  }
+]
